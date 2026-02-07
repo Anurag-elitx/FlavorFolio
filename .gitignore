@@ -1,0 +1,61 @@
+# ----- Node -----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----- Environment Variables -----
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# For client env files
+client/.env
+client/.env.local
+client/.env.development
+client/.env.production
+
+# For server env files
+server/.env
+server/.env.local
+server/.env.development
+server/.env.production
+
+# ----- Logs -----
+logs
+*.log
+log.*
+
+# ----- Build Output -----
+dist/
+build/
+*.tsbuildinfo
+
+# React production build
+client/build/
+client/dist/
+
+# ----- Cache -----
+.cache/
+.parcel-cache/
+.eslintcache
+.vscode/
+
+# ----- Mongo / Database -----
+dump/
+data/
+
+# ----- OS Files -----
+.DS_Store
+Thumbs.db
+
+# ----- Misc -----
+*.swp
+*.swo
+
+# ----- IDE -----
+.idea/
+*.iml
